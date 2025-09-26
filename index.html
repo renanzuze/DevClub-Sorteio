@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DevSorteio</title>
+    <link rel="stylesheet" href="./style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Oswald:wght@200..700&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="Primeira-div">
+        <img src="./Sorteio/sort 1.png" alt="Logo do Sorteio" class="logo">
+    </div>
+
+    <div class="Segunda-div">
+        <p>Sortear um numero</p>
+        <input placeholder="entre" type="number" class="input-min" min="1" max="1000">
+        <input placeholder="e" type="number" class="input-max" min="1" max="1000">
+        <button onclick="generateNumber()" id="button-sortear">Sortear</button>
+</body>
+    <script src="./script.js"></script>
+</html>
